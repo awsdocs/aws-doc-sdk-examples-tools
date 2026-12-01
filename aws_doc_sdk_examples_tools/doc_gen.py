@@ -24,6 +24,7 @@ from .metadata import (
     SDKPageVersion,
     CrossServicePage,
     validate_no_duplicate_api_examples,
+    validate_title_fields,
 )
 from .entities import expand_all_entities, EntityErrors
 from .metadata_errors import (
@@ -271,6 +272,7 @@ class DocGen:
             example.validate(self.errors, self.services, self.root)
         validate_metadata(self.root, self.validation.strict_titles, self.errors)
         validate_no_duplicate_api_examples(self.examples.values(), self.errors)
+        validate_title_fields(self.examples.values(), self.categories, self.errors)
         validate_snippets(
             [*self.examples.values()],
             self.snippets,

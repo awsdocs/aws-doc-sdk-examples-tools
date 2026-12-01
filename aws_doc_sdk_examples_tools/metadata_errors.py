@@ -355,6 +355,17 @@ class BasicsMustHaveSynopsisField(MetadataParseError):
 
 
 @dataclass
+class MissingTitleFields(MetadataParseError):
+    fields: str = ""
+
+    def message(self):
+        return (
+            f"has no {self.fields} and its category gives none. "
+            "Add them to the metadata, or a default to the category."
+        )
+
+
+@dataclass
 class AvailabilityVersionLanguageMismatch(MetadataParseError):
     extra_languages: str = ""
 
