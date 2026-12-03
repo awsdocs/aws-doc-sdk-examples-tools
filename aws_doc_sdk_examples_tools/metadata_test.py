@@ -21,6 +21,7 @@ from .metadata import (
     Version,
     Excerpt,
 )
+from .categories import Category, TitleInfo
 from .doc_gen import DocGen, parse_examples, check_id_format
 from .project_validator import ValidationConfig
 from .sdks import Sdk
@@ -1063,7 +1064,9 @@ def test_no_duplicate_title_abbrev():
             "a": Example(
                 id="a",
                 file=Path("a"),
+                title="Title a",
                 title_abbrev="abbr",
+                synopsis="synopsis a",
                 category="cat",
                 languages={
                     "java": Language(
@@ -1075,7 +1078,9 @@ def test_no_duplicate_title_abbrev():
             "b": Example(
                 id="b",
                 file=Path("b"),
+                title="Title b",
                 title_abbrev="abbr",
+                synopsis="synopsis b",
                 category="cat",
                 languages={
                     "java": Language(
@@ -1103,6 +1108,173 @@ def test_no_duplicate_title_abbrev():
     ]
 
     assert expected == [*errors]
+
+
+TITLE_CATEGORIES = {
+    "Actions": Category(
+        key="Actions",
+        display="Actions",
+        overrides=TitleInfo(
+            title="<code>{{.Action}}</code>",
+            title_abbrev="{{.Action}}",
+            synopsis="use <code>{{.Action}}</code>.",
+        ),
+    ),
+    "Scenarios": Category(key="Scenarios", display="Scenarios"),
+    "Basics": Category(
+        key="Basics",
+        display="Basics",
+        defaults=TitleInfo(
+            title="Learn the basics of {{.ServiceEntity}}",
+            title_abbrev="Learn the basics",
+        ),
+    ),
+}
+
+
+def title_example(id: str = "svc_Thing", **kwargs) -> Example:
+    kwargs.setdefault("category", "Scenarios")
+    kwargs.setdefault("services", {"svc": set(), "cvs": set()})
+    return Example(
+        id=id,
+        file=Path("metadata/svc_metadata.yaml"),
+        languages={
+            "java": Language(
+                name="java", property="java", versions=[Version(sdk_version=1)]
+            )
+        },
+        **kwargs,
+    )
+
+
+def validate_titles(*examples: Example, errors=None, categories=None) -> List:
+    doc_gen = DocGen(
+        Path(__file__).parent,
+        errors=errors or MetadataErrors(),
+        categories=TITLE_CATEGORIES if categories is None else categories,
+        examples={example.id: example for example in examples},
+    )
+    doc_gen.validate()
+    title_errors = (
+        metadata_errors.MissingTitleFields,
+        metadata_errors.NonAPIMustHaveTitleFields,
+    )
+    return [e for e in doc_gen.errors if isinstance(e, title_errors)]
+
+
+def missing_title_fields(fields: str, id: str = "svc_Thing"):
+    return metadata_errors.MissingTitleFields(
+        file=Path("metadata/svc_metadata.yaml"), id=id, fields=fields
+    )
+
+
+FULL_TITLES = dict(title="A title", title_abbrev="An abbrev", synopsis="does it.")
+
+
+@pytest.mark.parametrize("field", ["title", "title_abbrev", "synopsis"])
+def test_missing_title_field_is_an_error(field):
+    values = {**FULL_TITLES, field: ""}
+    assert validate_titles(title_example(**values)) == [missing_title_fields(field)]
+
+
+def test_missing_title_fields_absent_keys_are_errors():
+    example = Example(
+        id="svc_Thing",
+        file=Path("metadata/svc_metadata.yaml"),
+        languages={},
+        category="Scenarios",
+        services={"svc": set(), "cvs": set()},
+    )
+    assert validate_titles(example) == [
+        missing_title_fields("title, title_abbrev, synopsis")
+    ]
+
+
+def test_missing_title_fields_empty_string_is_missing():
+    assert validate_titles(title_example(title="", title_abbrev="", synopsis="")) == [
+        missing_title_fields("title, title_abbrev, synopsis")
+    ]
+
+
+def test_missing_title_fields_from_yaml_are_errors():
+    meta = yaml.safe_load(
+        """
+svc_Thing:
+  title: ""
+  category: Scenarios
+  languages: {}
+  services:
+    svc:
+"""
+    )
+    examples, errors = parse_examples(
+        Path("metadata/svc_metadata.yaml"), meta, {}, {}, set(), set(), None
+    )
+    assert examples[0].title == ""
+    assert examples[0].title_abbrev == ""
+    assert [str(e) for e in validate_titles(*examples)] == [
+        "In metadata/svc_metadata.yaml at svc_Thing, example svc_Thing has no "
+        "title, title_abbrev, synopsis and its category gives none. "
+        "Add them to the metadata, or a default to the category."
+    ]
+
+
+def test_synopsis_list_exempts_synopsis():
+    example = title_example(
+        title="A title",
+        title_abbrev="An abbrev",
+        synopsis_list=["Do this.", "Do that."],
+    )
+    assert validate_titles(example) == []
+
+
+def test_synopsis_list_does_not_exempt_titles():
+    example = title_example(synopsis_list=["Do this."])
+    assert validate_titles(example) == [missing_title_fields("title, title_abbrev")]
+
+
+def test_example_with_title_fields_passes():
+    assert validate_titles(title_example(**FULL_TITLES)) == []
+
+
+def test_category_templates_fill_title_fields():
+    action = title_example(
+        id="svc_Action", category="Api", services={"svc": {"Action"}}
+    )
+    basics = title_example(
+        id="svc_Basics", category="Basics", services={"svc": set()}, synopsis="does it."
+    )
+    assert validate_titles(action, basics) == []
+
+
+def test_basics_without_synopsis_is_an_error():
+    basics = title_example(category="Basics", services={"svc": set()})
+    assert validate_titles(basics) == [missing_title_fields("synopsis")]
+
+
+def test_unknown_category_is_checked():
+    example = title_example(category="Custom", title="A title")
+    assert validate_titles(example) == [missing_title_fields("title_abbrev, synopsis")]
+
+
+def test_missing_title_fields_without_categories():
+    assert validate_titles(title_example(), categories={}) == [
+        missing_title_fields("title, title_abbrev, synopsis")
+    ]
+
+
+def test_missing_title_fields_not_reported_twice_with_strict_titles():
+    errors = MetadataErrors()
+    errors.append(
+        metadata_errors.NonAPIMustHaveTitleFields(
+            file=Path("metadata/svc_metadata.yaml"), id="svc_Thing"
+        )
+    )
+    assert validate_titles(title_example(), errors=errors) == [
+        metadata_errors.NonAPIMustHaveTitleFields(
+            file=Path("metadata/svc_metadata.yaml"), id="svc_Thing"
+        )
+    ]
 
 
 if __name__ == "__main__":

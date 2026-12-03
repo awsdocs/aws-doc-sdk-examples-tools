@@ -405,3 +405,54 @@ def validate_no_duplicate_api_examples(
                         language=lang,
                     )
                 )
+
+
+TITLE_FIELDS = ("title", "title_abbrev", "synopsis")
+
+
+def validate_title_fields(
+    examples: Iterable[Example],
+    categories: Dict[str, Category],
+    errors: MetadataErrors,
+):
+    """Report each example that has no title, title_abbrev or synopsis after category templates.
+
+    A field is missing when the category has no override for it, the example has no value,
+    and the category has no default for it. synopsis is not required with a synopsis_list.
+    """
+    reported = {
+        error.id
+        for error in errors
+        if isinstance(
+            error,
+            (
+                metadata_errors.NonAPIMustHaveTitleFields,
+                metadata_errors.BasicsMustHaveSynopsisField,
+            ),
+        )
+    }
+    for example in examples:
+        if example.id in reported:
+            continue
+        try:
+            category: Optional[Category] = example.choose_category(categories)
+        except KeyError:
+            category = None
+        overrides = category.overrides if category else None
+        defaults = category.defaults if category else None
+        missing = [
+            name
+            for name in TITLE_FIELDS
+            if not (name == "synopsis" and example.synopsis_list)
+            and not (
+                (overrides and getattr(overrides, name))
+                or getattr(example, name)
+                or (defaults and getattr(defaults, name))
+            )
+        ]
+        if missing:
+            errors.append(
+                metadata_errors.MissingTitleFields(
+                    file=example.file, id=example.id, fields=", ".join(missing)
+                )
+            )
