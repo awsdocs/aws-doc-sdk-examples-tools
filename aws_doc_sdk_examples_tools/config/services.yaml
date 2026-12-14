@@ -847,7 +847,7 @@ config-service:
   version: config-2014-11-12
 connect:
   api_ref: connect/latest/APIReference/Welcome.html
-  blurb: ''
+  blurb: is an omnichannel cloud contact center that helps you provide customer service over voice, chat, and tasks.
   sdk_id: Connect
   expanded:
     long: Amazon Connect
