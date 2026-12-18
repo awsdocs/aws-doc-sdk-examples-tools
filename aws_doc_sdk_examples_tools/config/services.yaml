@@ -32,7 +32,7 @@ acm:
   version: acm-2015-12-08
 acm-pca:
   api_ref: privateca/latest/APIReference/Welcome.html
-  blurb: ''
+  blurb: enables you to create and manage private certificate authority hierarchies and issue private certificates for your organization.
   sdk_id: ACM PCA
   expanded:
     long: AWS Private Certificate Authority
@@ -48,7 +48,7 @@ acm-pca:
   version: acm-pca-2017-08-22
 alexa-for-business:
   api_ref: alexa-for-business/latest/APIReference/Welcome.html
-  blurb: ''
+  blurb: lets you use Alexa devices and skills to help people in your organization get more work done.
   sdk_id: ''
   expanded:
     long: Alexa For Business
@@ -96,7 +96,7 @@ apigatewaymanagementapi:
   version: apigatewaymanagementapi-2018-11-29
 apigatewayv2:
   api_ref: apigateway/latest/developerguide/welcome.html
-  blurb: ''
+  blurb: enables you to create, publish, and manage HTTP and WebSocket APIs at any scale.
   sdk_id: ApiGatewayV2
   expanded:
     long: Amazon API Gateway HTTP and WebSocket API
@@ -144,7 +144,7 @@ application-signals:
   version: application-signals-2024-04-15
 app-mesh:
   api_ref: app-mesh/latest/APIReference/Welcome.html
-  blurb: ''
+  blurb: is a service mesh that provides application-level networking so your services can communicate across multiple types of compute infrastructure.
   sdk_id: App Mesh
   expanded:
     long: AWS App Mesh
@@ -160,7 +160,7 @@ app-mesh:
   version: app-mesh-2019-01-25
 appconfig:
   api_ref: appconfig/2019-10-09/APIReference/Welcome.html
-  blurb: ''
+  blurb: helps you create, manage, and deploy application configuration data and feature flags to your applications.
   sdk_id: AppConfig
   expanded:
     long: AWS AppConfig
@@ -176,7 +176,7 @@ appconfig:
   version: appconfig-2019-10-09
 application-discovery-service:
   api_ref: application-discovery/latest/APIReference/Welcome.html
-  blurb: ''
+  blurb: helps you plan migrations to AWS by collecting usage and configuration data about your on-premises servers.
   sdk_id: Application Discovery Service
   expanded:
     long: AWS Application Discovery Service
@@ -192,7 +192,7 @@ application-discovery-service:
   version: discovery-2015-11-01
 apprunner:
   api_ref: apprunner/latest/api/Welcome.html
-  blurb: ''
+  blurb: is a fully managed service that makes it easy to deploy containerized web applications and APIs at scale.
   sdk_id: AppRunner
   expanded:
     long: AWS App Runner
@@ -224,7 +224,7 @@ appstream:
   version: appstream-2016-12-01
 athena:
   api_ref: athena/latest/APIReference/Welcome.html
-  blurb: ''
+  blurb: is an interactive query service that makes it easy to analyze data in Amazon S3 using standard SQL.
   sdk_id: Athena
   expanded:
     long: Amazon Athena
@@ -290,7 +290,7 @@ auto-scaling:
   api_ref: autoscaling/ec2/APIReference/Welcome.html
 auto-scaling-plans:
   api_ref: autoscaling/plans/APIReference/Welcome.html
-  blurb: ''
+  blurb: lets you create scaling plans that configure dynamic and predictive scaling for multiple resources in your application.
   sdk_id: Auto Scaling Plans
   expanded:
     long: AWS Auto Scaling Plans
@@ -306,7 +306,7 @@ auto-scaling-plans:
   version: autoscaling-plans-2018-01-06
 backup:
   api_ref: aws-backup/latest/devguide/api-reference.html
-  blurb: ''
+  blurb: is a fully managed service that makes it easy to centralize and automate data protection across AWS services, in the cloud and on premises.
   sdk_id: Backup
   expanded:
     long: AWS Backup
@@ -406,7 +406,7 @@ bedrock-agent-runtime:
   version: bedrock-agent-runtime-2023-12-12
 budgets:
   api_ref: aws-cost-management/latest/APIReference/Welcome.html
-  blurb: ''
+  blurb: lets you set custom budgets to track your AWS costs and usage, and alerts you when you exceed or are forecasted to exceed your thresholds.
   sdk_id: Budgets
   expanded:
     long: AWS Budgets
@@ -422,7 +422,7 @@ budgets:
   version: budgets-2016-10-20
 chime:
   api_ref: chime/latest/APIReference/welcome.html
-  blurb: ''
+  blurb: is a communications service for online meetings, video conferencing, calls, and chat.
   sdk_id: Chime
   expanded:
     long: Amazon Chime
@@ -438,7 +438,7 @@ chime:
   version: chime-2018-05-01
 cloud9:
   api_ref: cloud9/latest/APIReference/Welcome.html
-  blurb: ''
+  blurb: is a cloud-based integrated development environment (IDE) that lets you write, run, and debug code from a browser.
   sdk_id: Cloud9
   expanded:
     long: AWS Cloud9
@@ -454,7 +454,7 @@ cloud9:
   version: cloud9-2017-09-23
 cloudcontrol:
   api_ref: cloudcontrolapi/latest/APIReference/Welcome.html
-  blurb: ''
+  blurb: provides a consistent set of APIs to create, read, update, delete, and list AWS and third-party resources.
   sdk_id: CloudControl
   expanded:
     long: AWS Cloud Control API
@@ -502,7 +502,7 @@ cloudfront:
   version: cloudfront-2020-05-31
 cloudsearch-domain:
   api_ref: cloudsearch/latest/developerguide/search-api.html
-  blurb: ''
+  blurb: is a managed service that makes it simple to set up, manage, and scale a search solution for your website or application.
   sdk_id: CloudSearch Domain
   expanded:
     long: Amazon CloudSearch
@@ -582,7 +582,7 @@ cloudwatch-logs:
   version: logs-2014-03-28
 codeartifact:
   api_ref: codeartifact/latest/APIReference/Welcome.html
-  blurb: ''
+  blurb: is a fully managed artifact repository service that makes it easy to securely store, publish, and share software packages.
   sdk_id: codeartifact
   expanded:
     long: CodeArtifact
@@ -614,7 +614,7 @@ codebuild:
   version: codebuild-2016-10-06
 codecommit:
   api_ref: codecommit/latest/APIReference/Welcome.html
-  blurb: ''
+  blurb: is a fully managed source control service that hosts secure, Git-based repositories.
   sdk_id: CodeCommit
   expanded:
     long: AWS CodeCommit
@@ -630,7 +630,7 @@ codecommit:
   version: codecommit-2015-04-13
 codedeploy:
   api_ref: codedeploy/latest/APIReference/Welcome.html
-  blurb: ''
+  blurb: is a deployment service that automates application deployments to Amazon EC2 instances, on-premises instances, AWS Lambda functions, or Amazon ECS services.
   sdk_id: CodeDeploy
   expanded:
     long: AWS CodeDeploy
@@ -646,7 +646,7 @@ codedeploy:
   version: codedeploy-2014-10-06
 codeguru-reviewer:
   api_ref: codeguru/latest/reviewer-api/Welcome.html
-  blurb: ''
+  blurb: uses program analysis and machine learning to detect potential defects in your code and recommend how to fix them.
   sdk_id: CodeGuru Reviewer
   expanded:
     long: Amazon CodeGuru Reviewer
@@ -662,7 +662,7 @@ codeguru-reviewer:
   version: codeguru-reviewer-2019-09-19
 codepipeline:
   api_ref: codepipeline/latest/APIReference/Welcome.html
-  blurb: ''
+  blurb: is a continuous delivery service that helps you model, visualize, and automate the steps required to release your software.
   sdk_id: CodePipeline
   expanded:
     long: AWS CodePipeline
@@ -678,7 +678,7 @@ codepipeline:
   version: codepipeline-2015-07-09
 codestar:
   api_ref: codestar/latest/APIReference/Welcome.html
-  blurb: ''
+  blurb: lets you quickly develop, build, and deploy applications on AWS from a unified project dashboard.
   sdk_id: ''
   expanded:
     long: AWS CodeStar
@@ -694,7 +694,7 @@ codestar:
   version: '' # no longer published
 codestar-connections:
   api_ref: codestar-connections/latest/APIReference/Welcome.html
-  blurb: ''
+  blurb: lets you connect AWS resources, such as pipelines, to source code repositories hosted by third-party providers.
   sdk_id: CodeStar connections
   expanded:
     long: AWS CodeStar Connections
@@ -710,7 +710,7 @@ codestar-connections:
   version: codestar-connections-2019-12-01
 codestar-notifications:
   api_ref: codestar-notifications/latest/APIReference/Welcome.html
-  blurb: ''
+  blurb: lets you set up notifications for events in developer tools such as AWS CodeBuild, AWS CodeCommit, AWS CodeDeploy, and AWS CodePipeline.
   sdk_id: codestar notifications
   expanded:
     long: AWS CodeStar Notifications
@@ -814,7 +814,7 @@ comprehend:
   version: comprehend-2017-11-27
 comprehendmedical:
   api_ref: comprehend-medical/latest/api/Welcome.html
-  blurb: ''
+  blurb: uses natural language processing to extract medical information, such as conditions, medications, and tests, from unstructured clinical text.
   sdk_id: ComprehendMedical
   expanded:
     long: AWS Comprehend Medical
@@ -847,7 +847,7 @@ config-service:
   version: config-2014-11-12
 connect:
   api_ref: connect/latest/APIReference/Welcome.html
-  blurb: ''
+  blurb: is an omnichannel cloud contact center that helps you provide customer service at scale.
   sdk_id: Connect
   expanded:
     long: Amazon Connect
@@ -880,7 +880,7 @@ controltower:
   version: controltower-2018-05-10
 cost-and-usage-report-service:
   api_ref: aws-cost-management/latest/APIReference/Welcome.html
-  blurb: ''
+  blurb: delivers detailed reports about your AWS costs and usage to an Amazon S3 bucket.
   sdk_id: Cost and Usage Report Service
   expanded:
     long: AWS Cost and Usage Report
@@ -896,7 +896,7 @@ cost-and-usage-report-service:
   version: cur-2017-01-06
 cost-explorer:
   api_ref: aws-cost-management/latest/APIReference/Welcome.html
-  blurb: ''
+  blurb: lets you visualize, understand, and manage your AWS costs and usage over time.
   sdk_id: Cost Explorer
   expanded:
     long: AWS Cost Explorer Service
@@ -912,7 +912,7 @@ cost-explorer:
   version: ce-2017-10-25
 data-pipeline:
   api_ref: datapipeline/latest/APIReference/Welcome.html
-  blurb: ''
+  blurb: is a web service that helps you reliably process and move data between AWS compute and storage services and on-premises data sources.
   sdk_id: Data Pipeline
   expanded:
     long: AWS Data Pipeline
@@ -928,7 +928,7 @@ data-pipeline:
   version: data-pipeline-2012-10-29
 database-migration-service:
   api_ref: dms/latest/APIReference/Welcome.html
-  blurb: ''
+  blurb: helps you migrate databases to AWS quickly and securely, with minimal downtime for the source database.
   sdk_id: Database Migration Service
   expanded:
     long: AWS Database Migration Service
@@ -960,7 +960,7 @@ datasync:
   version: datasync-2018-11-09
 dax:
   api_ref: amazondynamodb/latest/APIReference/Welcome.html
-  blurb: ''
+  blurb: is a fully managed, highly available, in-memory cache for Amazon DynamoDB that delivers up to a 10 times performance improvement.
   sdk_id: DAX
   expanded:
     long: DynamoDB Accelerator
@@ -976,7 +976,7 @@ dax:
   version: dax-2017-04-19
 detective:
   api_ref: detective/latest/APIReference/Welcome.html
-  blurb: ''
+  blurb: helps you analyze, investigate, and identify the root cause of potential security issues or suspicious activities.
   sdk_id: Detective
   expanded:
     long: Amazon Detective
@@ -1008,7 +1008,7 @@ device-farm:
   version: devicefarm-2015-06-23
 direct-connect:
   api_ref: directconnect/latest/APIReference/Welcome.html
-  blurb: ''
+  blurb: links your internal network to an AWS Direct Connect location over a standard Ethernet fiber-optic cable.
   sdk_id: Direct Connect
   expanded:
     long: AWS Direct Connect
@@ -1024,7 +1024,7 @@ direct-connect:
   version: direct-connect-2012-10-25
 directory-service:
   api_ref: directoryservice/latest/APIReference/Welcome.html
-  blurb: ''
+  blurb: provides multiple ways to use Microsoft Active Directory with other AWS services.
   sdk_id: Directory Service
   expanded:
     long: AWS Directory Service
@@ -1040,7 +1040,7 @@ directory-service:
   version: ds-2015-04-16
 directory-service-data:
   api_ref: directoryservicedata/latest/DirectoryServiceDataAPIReference/Welcome.html
-  blurb: ''
+  blurb: lets you manage users, groups, and group memberships in your AWS Managed Microsoft AD directory.
   sdk_id: Directory Service Data
   expanded:
     long: AWS Directory Service Data
@@ -1056,7 +1056,7 @@ directory-service-data:
   version: directory-service-data-2023-05-31
 dlm:
   api_ref: dlm/latest/APIReference/Welcome.html
-  blurb: ''
+  blurb: automates the creation, retention, and deletion of Amazon EBS snapshots and EBS-backed AMIs.
   sdk_id: DLM
   expanded:
     long: Amazon Data Lifecycle Manager
@@ -1072,7 +1072,7 @@ dlm:
   version: dlm-2018-01-12
 docdb:
   api_ref: documentdb/latest/developerguide/api-reference.html
-  blurb: ''
+  blurb: is a fully managed, MongoDB-compatible document database service designed for JSON data management at scale.
   sdk_id: DocDB
   expanded:
     long: Amazon DocumentDB (with MongoDB compatibility)
@@ -1121,7 +1121,7 @@ dynamodb:
   version: dynamodb-2012-08-10
 dynamodb-streams:
   api_ref: dynamodb-streams/latest/APIReference/Welcome.html
-  blurb: ''
+  blurb: captures a time-ordered sequence of item-level modifications in a DynamoDB table and stores this information in a log for up to 24 hours.
   sdk_id: DynamoDB Streams
   expanded:
     long: Amazon DynamoDB Streams
@@ -1170,7 +1170,7 @@ ec2:
   version: ec2-2016-11-15
 ec2-instance-connect:
   api_ref: ec2-instance-connect/latest/APIReference/Welcome.html
-  blurb: ''
+  blurb: lets you connect to your Linux instances using Secure Shell (SSH) with short-lived keys controlled by IAM policies.
   sdk_id: EC2 Instance Connect
   expanded:
     long: Amazon EC2 Instance Connect
@@ -1202,7 +1202,7 @@ ecr:
   version: ecr-2015-09-21
 ecr-public:
   api_ref: AmazonECRPublic/latest/APIReference/Welcome.html
-  blurb: ''
+  blurb: is a managed container image registry service for storing, managing, sharing, and deploying public container images.
   sdk_id: ECR PUBLIC
   expanded:
     long: Amazon Elastic Container Registry Public
@@ -1234,7 +1234,7 @@ ecs:
   version: ecs-2014-11-13
 efs:
   api_ref: efs/latest/ug/api-reference.html
-  blurb: ''
+  blurb: provides serverless, fully elastic file storage that grows and shrinks automatically as you add and remove files.
   sdk_id: EFS
   expanded:
     long: Amazon Elastic File System
@@ -1266,7 +1266,7 @@ eks:
   version: eks-2017-11-01
 elastic-beanstalk:
   api_ref: elasticbeanstalk/latest/api/Welcome.html
-  blurb: ''
+  blurb: lets you deploy and manage web applications in the AWS Cloud without worrying about the infrastructure that runs them.
   sdk_id: Elastic Beanstalk
   expanded:
     long: AWS Elastic Beanstalk
@@ -1314,7 +1314,7 @@ elastic-load-balancing-v2:
   version: elasticloadbalancingv2-2015-12-01
 elastic-transcoder:
   api_ref: elastictranscoder/latest/developerguide/api-reference.html
-  blurb: ''
+  blurb: lets you convert media files stored in Amazon S3 into formats that play on devices such as smartphones, tablets, and PCs.
   sdk_id: Elastic Transcoder
   expanded:
     long: Amazon Elastic Transcoder
@@ -1330,7 +1330,7 @@ elastic-transcoder:
   version: elastic-transcoder-2012-09-25
 elasticache:
   api_ref: AmazonElastiCache/latest/APIReference/Welcome.html
-  blurb: ''
+  blurb: is a fully managed, in-memory caching service compatible with Valkey, Memcached, and Redis OSS.
   sdk_id: ElastiCache
   expanded:
     long: Amazon ElastiCache
@@ -1346,7 +1346,7 @@ elasticache:
   version: elasticache-2015-02-02
 elasticsearch-service:
   api_ref: opensearch-service/latest/APIReference/API_Operations_Amazon_OpenSearch_Service.html
-  blurb: ''
+  blurb: is a managed service that makes it easy to deploy, operate, and scale OpenSearch clusters in the AWS Cloud.
   sdk_id: Elasticsearch Service
   expanded:
     long: Amazon OpenSearch Service
@@ -1378,7 +1378,7 @@ emr:
   version: elasticmapreduce-2009-03-31
 emr-containers:
   api_ref: emr-on-eks/latest/APIReference/Welcome.html
-  blurb: ''
+  blurb: lets you run open-source big data frameworks such as Apache Spark on Amazon Elastic Kubernetes Service (Amazon EKS).
   sdk_id: EMR containers
   expanded:
     long: Amazon EMR on EKS
@@ -1458,7 +1458,7 @@ forecast:
   version: forecast-2018-06-26
 fis:
   api_ref: fis/latest/APIReference/Welcome.html
-  blurb: ''
+  blurb: is a managed service that lets you run fault injection experiments to improve the performance, observability, and resilience of your applications.
   sdk_id: fis
   expanded:
     long: AWS Fault Injection Simulator
@@ -1474,7 +1474,7 @@ fis:
   version: fis-2020-12-01
 fms:
   api_ref: fms/2018-01-01/APIReference/Welcome.html
-  blurb: ''
+  blurb: simplifies administration and maintenance of firewall rules and protections across your accounts and applications in AWS Organizations.
   sdk_id: FMS
   expanded:
     long: AWS Firewall Manager
@@ -1490,7 +1490,7 @@ fms:
   version: fms-2018-01-01
 fsx:
   api_ref: fsx/latest/APIReference/welcome.html
-  blurb: ''
+  blurb: provides fully managed shared file storage built on popular file systems, such as NetApp ONTAP, OpenZFS, Windows File Server, and Lustre.
   sdk_id: FSx
   expanded:
     long: Amazon FSx
@@ -1506,7 +1506,7 @@ fsx:
   version: fsx-2018-03-01
 gamelift:
   api_ref: gamelift/latest/apireference/Welcome.html
-  blurb: ''
+  blurb: is a managed service for deploying, operating, and scaling dedicated game servers for multiplayer games.
   sdk_id: GameLift
   expanded:
     long: Amazon GameLift
@@ -1592,7 +1592,7 @@ glacier:
   version: glacier-2012-06-01
 global-accelerator:
   api_ref: global-accelerator/latest/api/Welcome.html
-  blurb: ''
+  blurb: improves the availability and performance of your applications by routing traffic through the AWS global network.
   sdk_id: Global Accelerator
   expanded:
     long: AWS Global Accelerator
@@ -1627,7 +1627,7 @@ glue:
   version: glue-2017-03-31
 grafana:
   api_ref: grafana/latest/APIReference/Welcome.html
-  blurb: ''
+  blurb: is a fully managed data visualization service for querying, correlating, and visualizing operational metrics, logs, and traces.
   sdk_id: grafana
   expanded:
     long: Amazon Managed Grafana
@@ -1643,7 +1643,7 @@ grafana:
   version: grafana-2020-08-18
 greengrass:
   api_ref: greengrass/v1/apireference/api-doc.html
-  blurb: ''
+  blurb: extends AWS IoT to edge devices so they can act locally on the data they generate.
   sdk_id: Greengrass
   expanded:
     long: AWS IoT Greengrass
@@ -1659,7 +1659,7 @@ greengrass:
   version: greengrass-2017-06-07
 greengrassv2:
   api_ref: greengrass/v2/APIReference/Welcome.html
-  blurb: ''
+  blurb: is an open-source edge runtime and cloud service for building, deploying, and managing software on IoT devices.
   sdk_id: GreengrassV2
   expanded:
     long: AWS IoT Greengrass V2
@@ -1675,7 +1675,7 @@ greengrassv2:
   version: greengrassv2-2020-11-30
 guardduty:
   api_ref: guardduty/latest/APIReference/Welcome.html
-  blurb: ''
+  blurb: is a threat detection service that continuously monitors your AWS accounts and workloads for malicious activity.
   sdk_id: GuardDuty
   expanded:
     long: Amazon GuardDuty
@@ -1691,7 +1691,7 @@ guardduty:
   version: guardduty-2017-11-28
 health:
   api_ref: health/latest/APIReference/Welcome.html
-  blurb: ''
+  blurb: provides ongoing visibility into your resource performance and the availability of your AWS services and accounts.
   sdk_id: Health
   expanded:
     long: AWS Health
@@ -1707,7 +1707,7 @@ health:
   version: health-2016-08-04
 healthlake:
   api_ref: healthlake/latest/APIReference/Welcome.html
-  blurb: ''
+  blurb: is a HIPAA-eligible service that lets you store, transform, query, and analyze health data in the FHIR format.
   sdk_id: HealthLake
   expanded:
     long: AWS HealthLake
@@ -1740,7 +1740,7 @@ iam:
   version: iam-2010-05-08
 imagebuilder:
   api_ref: imagebuilder/latest/APIReference/Welcome.html
-  blurb: ''
+  blurb: is a fully managed service that automates the creation, management, and deployment of customized, secure, and up-to-date server images.
   sdk_id: imagebuilder
   expanded:
     long: EC2 Image Builder
@@ -1756,7 +1756,7 @@ imagebuilder:
   version: imagebuilder-2019-12-02
 inspector:
   api_ref: inspector/latest/APIReference/Welcome.html
-  blurb: ''
+  blurb: is a vulnerability management service that continuously scans your AWS workloads for software vulnerabilities and unintended network exposure.
   sdk_id: Inspector
   expanded:
     long: Amazon Inspector
@@ -1805,7 +1805,7 @@ iot:
   version: iot-2015-05-28
 iot-data-plane:
   api_ref: iot/latest/apireference/Welcome.html
-  blurb: ''
+  blurb: lets you publish messages to MQTT topics and get, update, and delete the shadows of your AWS IoT things.
   sdk_id: IoT Data Plane
   expanded:
     long: AWS IoT data
@@ -1821,7 +1821,7 @@ iot-data-plane:
   version: iot-data-2015-05-28
 iot-events:
   api_ref: iotevents/latest/apireference/Welcome.html
-  blurb: ''
+  blurb: helps you monitor your equipment or device fleets for failures or changes in operation, and triggers actions when such events occur.
   sdk_id: IoT Events
   expanded:
     long: AWS IoT Events
@@ -1837,7 +1837,7 @@ iot-events:
   version: iot-events-2018-07-27
 iot-events-data:
   api_ref: iotevents/latest/apireference/Welcome.html
-  blurb: ''
+  blurb: lets you send inputs to detectors, and list and view the state of detectors and alarms.
   sdk_id: IoT Events Data
   expanded:
     long: AWS IoT Events-Data
@@ -1853,7 +1853,7 @@ iot-events-data:
   version: iotevents-data-2018-10-23
 iot-jobs-data-plane:
   api_ref: iot/latest/apireference/Welcome.html
-  blurb: ''
+  blurb: lets devices get and update the status of the jobs that you send to them.
   sdk_id: IoT Jobs Data Plane
   expanded:
     long: AWS IoT Jobs SDK release
@@ -1869,7 +1869,7 @@ iot-jobs-data-plane:
   version: iot-jobs-data-2017-09-29
 iot-wireless:
   api_ref: iot-wireless/2020-11-22/apireference/Welcome.html
-  blurb: ''
+  blurb: lets you connect and manage LoRaWAN and Amazon Sidewalk devices with AWS IoT Core.
   sdk_id: IoT Wireless
   expanded:
     long: AWS IoT Wireless
@@ -1885,7 +1885,7 @@ iot-wireless:
   version: iot-wireless-2020-11-22
 iotanalytics:
   api_ref: iotanalytics/latest/APIReference/Welcome.html
-  blurb: ''
+  blurb: is a fully managed service that lets you collect, process, store, and analyze large volumes of IoT data.
   sdk_id: IoTAnalytics
   expanded:
     long: AWS IoT Analytics
@@ -1901,7 +1901,7 @@ iotanalytics:
   version: iotanalytics-2017-11-27
 iotdeviceadvisor:
   api_ref: iot/latest/apireference/Welcome.html
-  blurb: ''
+  blurb: is a cloud-based, fully managed test capability for validating IoT devices during device software development.
   sdk_id: IotDeviceAdvisor
   expanded:
     long: AWS IoT Core Device Advisor
@@ -1933,7 +1933,7 @@ iotfleetwise:
   version: iotfleetwise-2021-06-17
 iotsitewise:
   api_ref: iot-sitewise/latest/APIReference/Welcome.html
-  blurb: ''
+  blurb: lets you collect, store, organize, and monitor data from industrial equipment at scale.
   sdk_id: IoTSiteWise
   expanded:
     long: AWS IoT SiteWise
@@ -1949,7 +1949,7 @@ iotsitewise:
   version: iotsitewise-2019-12-02
 iotthingsgraph:
   api_ref: iot-twinmaker/latest/apireference/Welcome.html
-  blurb: ''
+  blurb: lets you visually connect different devices and web services to build IoT applications.
   sdk_id: IoTThingsGraph
   expanded:
     long: AWS IoT Things Graph
@@ -1965,7 +1965,7 @@ iotthingsgraph:
   version: iotthingsgraph-2018-09-06
 ivs:
   api_ref: ivs/latest/APIReference/Welcome.html
-  blurb: ''
+  blurb: is a managed live streaming solution for creating interactive video experiences.
   sdk_id: ivs
   expanded:
     long: Amazon Interactive Video Service
@@ -1981,7 +1981,7 @@ ivs:
   version: ivs-2020-07-14
 ivs-realtime:
   api_ref: ivs/latest/RealTimeAPIReference/Welcome.html
-  blurb: ''
+  blurb: lets you build real-time interactive video experiences with latency of less than 300 milliseconds.
   sdk_id: IVS RealTime
   expanded:
     long: Amazon Interactive Video Service Real-Time Streaming
@@ -1997,7 +1997,7 @@ ivs-realtime:
   version: ivs-realtime-2020-07-14
 ivschat:
   api_ref: ivs/latest/ChatAPIReference/Welcome.html
-  blurb: ''
+  blurb: is a managed, live chat feature to accompany live video streams.
   sdk_id: ivschat
   expanded:
     long: Amazon Interactive Video Service Chat
@@ -2013,7 +2013,7 @@ ivschat:
   version: ivschat-2020-07-14
 kafka:
   api_ref: MSK/2.0/APIReference/welcome.html
-  blurb: ''
+  blurb: is a fully managed service that makes it easy to build and run applications that use Apache Kafka to process streaming data.
   sdk_id: Kafka
   expanded:
     long: Amazon Managed Streaming for Apache Kafka
@@ -2109,7 +2109,7 @@ kms:
   version: kms-2014-11-01
 lakeformation:
   api_ref: lake-formation/latest/APIReference/Welcome.html
-  blurb: ''
+  blurb: makes it easy to centrally govern, secure, and share data for analytics and machine learning.
   sdk_id: LakeFormation
   expanded:
     long: AWS Lake Formation
@@ -2160,7 +2160,7 @@ lex:
   version: runtime.lex.v2-2020-08-07
 license-manager:
   api_ref: license-manager/latest/APIReference/Welcome.html
-  blurb: ''
+  blurb: streamlines the process of bringing software vendor licenses to the cloud and managing their usage.
   sdk_id: License Manager
   expanded:
     long: AWS License Manager
@@ -2176,7 +2176,7 @@ license-manager:
   version: license-manager-2018-08-01
 lightsail:
   api_ref: lightsail/2016-11-28/api-reference/Welcome.html
-  blurb: ''
+  blurb: offers easy-to-use virtual private servers, containers, storage, databases, and more at a cost-effective monthly price.
   sdk_id: Lightsail
   expanded:
     long: Amazon Lightsail
@@ -2226,7 +2226,7 @@ lookoutvision:
   version: lookoutvision-2020-11-20
 machine-learning:
   api_ref: machine-learning/latest/APIReference/Welcome.html
-  blurb: ''
+  blurb: lets you create machine learning models and generate predictions from your data.
   sdk_id: Machine Learning
   expanded:
     long: Amazon Machine Learning
@@ -2242,7 +2242,7 @@ machine-learning:
   version: machinelearning-2014-12-12
 macie2:
   api_ref: macie/latest/APIReference/welcome.html
-  blurb: ''
+  blurb: is a data security service that uses machine learning and pattern matching to discover and help protect your sensitive data in Amazon S3.
   sdk_id: Macie2
   expanded:
     long: Amazon Macie
@@ -2308,7 +2308,7 @@ marketplace-catalog:
   version: marketplace-catalog-2018-09-17
 mediaconnect:
   api_ref: mediaconnect/latest/APIReference/Welcome.html
-  blurb: ''
+  blurb: is a reliable, secure, and flexible transport service for live video.
   sdk_id: MediaConnect
   expanded:
     long: AWS Elemental MediaConnect
@@ -2372,7 +2372,7 @@ mediapackage:
   version: mediapackage-2017-10-12
 mediapackage-vod:
   api_ref: mediapackage-vod/latest/apireference/what-is-mp-vod.html
-  blurb: ''
+  blurb: prepares and protects video-on-demand content for delivery over the internet.
   sdk_id: MediaPackage Vod
   expanded:
     long: AWS Elemental MediaPackage Video on Demand
@@ -2388,7 +2388,7 @@ mediapackage-vod:
   version: mediapackage-vod-2018-11-07
 mediastore:
   api_ref: mediastore/latest/apireference/Welcome.html
-  blurb: ''
+  blurb: is a storage service optimized for media that delivers the performance needed for live video.
   sdk_id: MediaStore
   expanded:
     long: AWS Elemental MediaStore
@@ -2404,7 +2404,7 @@ mediastore:
   version: mediastore-2017-09-01
 mediastore-data:
   api_ref: mediastore/latest/apireference/Welcome.html
-  blurb: ''
+  blurb: lets you upload, download, and delete objects in an AWS Elemental MediaStore container.
   sdk_id: MediaStore Data
   expanded:
     long: AWS Elemental MediaStore Data Plane
@@ -2420,7 +2420,7 @@ mediastore-data:
   version: mediastore-data-2017-09-01
 mediatailor:
   api_ref: mediatailor/latest/apireference/Welcome.html
-  blurb: ''
+  blurb: is a channel assembly and personalized ad-insertion service for video providers.
   sdk_id: MediaTailor
   expanded:
     long: AWS Elemental MediaTailor
@@ -2468,7 +2468,7 @@ migration-hub:
   version: migration-hub-2017-05-31
 memorydb:
   api_ref: memorydb/latest/APIReference/Welcome.html
-  blurb: ''
+  blurb: is a durable, in-memory database service that delivers ultra-fast performance and is compatible with Valkey and Redis OSS.
   sdk_id: MemoryDB
   expanded:
     long: Amazon MemoryDB for Redis
@@ -2500,7 +2500,7 @@ neptune:
   version: neptune-2014-10-31
 networkmanager:
   api_ref: networkmanager/latest/APIReference/Welcome.html
-  blurb: ''
+  blurb: lets you centrally manage and monitor your global network across AWS and on premises.
   sdk_id: NetworkManager
   expanded:
     long: AWS Network Manager
@@ -2548,7 +2548,7 @@ networkflowmonitor:
   version: networkflowmonitor-2023-04-19
 nimble:
   api_ref: nimble-studio/latest/APIReference/Welcome.html
-  blurb: ''
+  blurb: lets creative studios produce visual effects, animation, and interactive content entirely in the cloud.
   sdk_id: ''
   expanded:
     long: Amazon Nimble Studio
@@ -2564,7 +2564,7 @@ nimble:
   version: '' # no longer published
 oam:
   api_ref: OAM/latest/APIReference/Welcome.html
-  blurb: ''
+  blurb: lets you set up cross-account observability so you can monitor and troubleshoot applications that span multiple accounts within a Region.
   sdk_id: OAM
   expanded:
     long: Amazon CloudWatch Observability Access Monitor
@@ -2596,7 +2596,7 @@ observabilityadmin:
   version: observabilityadmin-2018-05-10
 omics:
   api_ref: omics/latest/api/Welcome.html
-  blurb: ''
+  blurb: is a purpose-built service that helps you store, query, analyze, and generate insights from genomics and other biological data.
   sdk_id: Omics
   expanded:
     long: AWS HealthOmics
@@ -2628,7 +2628,7 @@ opensearch:
   version: es-2021-01-01
 opsworks:
   api_ref: opsworks/latest/APIReference/Welcome.html
-  blurb: ''
+  blurb: is a configuration management service that helps you configure and operate applications using Chef or Puppet.
   sdk_id: OpsWorks
   expanded:
     long: AWS OpsWorks
@@ -2644,7 +2644,7 @@ opsworks:
   version: opsworks-2013-02-18
 opsworkscm:
   api_ref: opsworks-cm/latest/APIReference/Welcome.html
-  blurb: ''
+  blurb: lets you create and manage AWS OpsWorks for Chef Automate and AWS OpsWorks for Puppet Enterprise servers.
   sdk_id: OpsWorksCM
   expanded:
     long: AWS OpsWorks CM
@@ -2676,7 +2676,7 @@ organizations:
   version: organizations-2016-11-28
 outposts:
   api_ref: outposts/latest/APIReference/Welcome.html
-  blurb: ''
+  blurb: is a fully managed service that extends AWS infrastructure, services, APIs, and tools to on-premises locations.
   sdk_id: Outposts
   expanded:
     long: AWS Outposts
@@ -2708,7 +2708,7 @@ partnercentral-selling:
   version: partnercentral-selling-2022-07-26
 payment-cryptography:
   api_ref: payment-cryptography/latest/APIReference/Welcome.html
-  blurb: ''
+  blurb: lets you create and manage cryptographic keys used for payment processing.
   sdk_id: Payment Cryptography
   expanded:
     long: AWS Payment Cryptography
@@ -2724,7 +2724,7 @@ payment-cryptography:
   version: payment-cryptography-2021-09-14
 payment-cryptography-data:
   api_ref: payment-cryptography/latest/DataAPIReference/Welcome.html
-  blurb: ''
+  blurb: lets you perform cryptographic operations used in payment processing, such as encrypting data and generating and verifying PINs and card verification values.
   sdk_id: Payment Cryptography Data
   expanded:
     long: AWS Payment Cryptography Data Plane
@@ -2791,7 +2791,7 @@ personalize-events:
   version: personalize-events-2018-03-22
 pi:
   api_ref: performance-insights/latest/APIReference/Welcome.html
-  blurb: ''
+  blurb: helps you monitor your Amazon RDS database load so you can analyze and troubleshoot database performance.
   sdk_id: PI
   expanded:
     long: Amazon Relational Database Service Performance Insights
@@ -2889,7 +2889,7 @@ polly:
   version: polly-2016-06-10
 pricing:
   api_ref: aws-cost-management/latest/APIReference/Welcome.html
-  blurb: ''
+  blurb: lets you query the prices of AWS services and receive notifications when prices change.
   sdk_id: Pricing
   expanded:
     long: AWS Price List
@@ -2905,7 +2905,7 @@ pricing:
   version: pricing-2017-10-15
 proton:
   api_ref: proton/latest/APIReference/Welcome.html
-  blurb: ''
+  blurb: is a managed service that lets platform teams create templates that developers use to deploy container and serverless applications.
   sdk_id: Proton
   expanded:
     long: AWS Proton
@@ -2937,7 +2937,7 @@ qldb:
   version: qldb-2019-01-02
 ram:
   api_ref: ram/latest/APIReference/Welcome.html
-  blurb: ''
+  blurb: helps you securely share your resources across AWS accounts, within your organization or organizational units, and with IAM roles and users.
   sdk_id: RAM
   expanded:
     long: AWS Resource Access Manager
@@ -3020,7 +3020,7 @@ rekognition:
   version: rekognition-2016-06-27
 resource-explorer-2:
   api_ref: resource-explorer/latest/apireference/Welcome.html
-  blurb: ''
+  blurb: lets you search for and discover resources across AWS Regions in your account.
   sdk_id: Resource Explorer 2
   expanded:
     long: AWS Resource Explorer
@@ -3036,7 +3036,7 @@ resource-explorer-2:
   version: resource-explorer-2-2022-07-28
 resource-groups:
   api_ref: ARG/latest/APIReference/Welcome.html
-  blurb: ''
+  blurb: lets you organize AWS resources into groups so you can manage and automate tasks on many resources at one time.
   sdk_id: Resource Groups
   expanded:
     long: AWS Resource Groups
@@ -3052,7 +3052,7 @@ resource-groups:
   version: resource-groups-2017-11-27
 resource-groups-tagging-api:
   api_ref: resourcegroupstagging/latest/APIReference/overview.html
-  blurb: ''
+  blurb: lets you centrally add, remove, and find tags on resources across multiple AWS services.
   sdk_id: Resource Groups Tagging API
   expanded:
     long: AWS Resource Groups Tagging API
@@ -3068,7 +3068,7 @@ resource-groups-tagging-api:
   version: resource-groups-tagging-api-2017-01-26
 robomaker:
   api_ref: robomaker/latest/dg/API_Reference.html
-  blurb: ''
+  blurb: lets you develop, test, and deploy robotics applications at scale.
   sdk_id: RoboMaker
   expanded:
     long: AWS RoboMaker
@@ -3150,7 +3150,7 @@ route53-recovery-cluster:
   version: route53-recovery-cluster-2019-12-02
 route53resolver:
   api_ref: Route53/latest/APIReference/Welcome.html
-  blurb: ''
+  blurb: responds recursively to DNS queries from AWS resources and lets you forward DNS queries between your VPCs and your network.
   sdk_id: Route53Resolver
   expanded:
     long: Amazon Route 53 Resolver
@@ -3265,7 +3265,7 @@ secrets-manager:
   version: secretsmanager-2017-10-17
 securityhub:
   api_ref: securityhub/1.0/APIReference/Welcome.html
-  blurb: ''
+  blurb: gives you a comprehensive view of your security state in AWS and helps you check your environment against security standards and best practices.
   sdk_id: SecurityHub
   expanded:
     long: AWS Security Hub
@@ -3297,7 +3297,7 @@ securitylake:
   version: securitylake-2018-05-10
 serverlessapplicationrepository:
   api_ref: serverlessrepo/latest/devguide/operations.html
-  blurb: ''
+  blurb: is a managed repository that lets teams, organizations, and developers store and share reusable serverless applications.
   sdk_id: ServerlessApplicationRepository
   expanded:
     long: AWS Serverless Application Repository
@@ -3313,7 +3313,7 @@ serverlessapplicationrepository:
   version: serverlessrepo-2017-09-08
 service-catalog:
   api_ref: servicecatalog/latest/dg/API_Reference.html
-  blurb: ''
+  blurb: lets you centrally create and manage catalogs of IT services that are approved for use on AWS.
   sdk_id: Service Catalog
   expanded:
     long: AWS Service Catalog
@@ -3329,7 +3329,7 @@ service-catalog:
   version: service-catalog-2015-12-10
 service-catalog-appregistry:
   api_ref: servicecatalog/latest/dg/API_Reference.html
-  blurb: ''
+  blurb: lets you store and manage your applications and their associated metadata, such as resources and attributes.
   sdk_id: Service Catalog AppRegistry
   expanded:
     long: AWS Service Catalog AppRegistry
@@ -3345,7 +3345,7 @@ service-catalog-appregistry:
   version: servicecatalog-appregistry-2020-06-24
 service-quotas:
   api_ref: servicequotas/2019-06-24/apireference/Welcome.html
-  blurb: ''
+  blurb: lets you view and manage your quotas for AWS services from a central location.
   sdk_id: Service Quotas
   expanded:
     long: Service Quotas
@@ -3361,7 +3361,7 @@ service-quotas:
   version: service-quotas-2019-06-24
 servicediscovery:
   api_ref: cloud-map/latest/api/Welcome.html
-  blurb: ''
+  blurb: is a cloud resource discovery service that lets you register application resources with custom names.
   sdk_id: ServiceDiscovery
   expanded:
     long: AWS Cloud Map
@@ -3427,7 +3427,7 @@ sfn:
   version: states-2016-11-23
 shield:
   api_ref: waf/latest/DDOSAPIReference/Welcome.html
-  blurb: ''
+  blurb: is a managed service that helps protect applications running on AWS against distributed denial of service (DDoS) attacks.
   sdk_id: Shield
   expanded:
     long: AWS Shield
@@ -3443,7 +3443,7 @@ shield:
   version: shield-2016-06-02
 signer:
   api_ref: signer/latest/api/Welcome.html
-  blurb: ''
+  blurb: is a fully managed code-signing service that helps you ensure the trust and integrity of your code.
   sdk_id: signer
   expanded:
     long: AWS Signer
@@ -3524,7 +3524,7 @@ ssm:
   version: ssm-2014-11-06
 ssm-contacts:
   api_ref: incident-manager/latest/APIReference/Welcome.html
-  blurb: ''
+  blurb: lets you manage the contacts, escalation plans, and on-call rotations that respond to incidents.
   sdk_id: SSM Contacts
   expanded:
     long: AWS Systems Manager Incident Manager Contacts
@@ -3540,7 +3540,7 @@ ssm-contacts:
   version: ssm-contacts-2021-05-03
 ssm-incidents:
   api_ref: incident-manager/latest/APIReference/Welcome.html
-  blurb: ''
+  blurb: helps you mitigate and recover from incidents affecting your applications hosted on AWS.
   sdk_id: SSM Incidents
   expanded:
     long: AWS Systems Manager Incident Manager
@@ -3556,7 +3556,7 @@ ssm-incidents:
   version: ssm-incidents-2018-05-10
 storage-gateway:
   api_ref: storagegateway/latest/APIReference/Welcome.html
-  blurb: ''
+  blurb: is a hybrid cloud storage service that gives you on-premises access to virtually unlimited cloud storage.
   sdk_id: Storage Gateway
   expanded:
     long: AWS Storage Gateway
@@ -3605,7 +3605,7 @@ support:
   version: support-2013-04-15
 swf:
   api_ref: amazonswf/latest/apireference/Welcome.html
-  blurb: ''
+  blurb: helps you build, run, and scale background jobs that have parallel or sequential steps.
   sdk_id: SWF
   expanded:
     long: Amazon Simple Workflow Service
@@ -3621,7 +3621,7 @@ swf:
   version: swf-2012-01-25
 synthetics:
   api_ref: AmazonSynthetics/latest/APIReference/Welcome.html
-  blurb: ''
+  blurb: lets you create canaries, which are configurable scripts that run on a schedule to monitor your endpoints and APIs.
   guide:
     subtitle: Synthetic monitoring (canaries)
     url: AmazonCloudWatch/latest/monitoring/CloudWatch_Synthetics_Canaries.html
@@ -3734,7 +3734,7 @@ trustedadvisor:
   version: trustedadvisor-2022-09-15
 verifiedpermissions:
   api_ref: verifiedpermissions/latest/apireference/Welcome.html
-  blurb: ''
+  blurb: is a scalable permissions management and fine-grained authorization service for the applications that you build.
   sdk_id: VerifiedPermissions
   expanded:
     long: Amazon Verified Permissions
@@ -3750,7 +3750,7 @@ verifiedpermissions:
   version: verifiedpermissions-2021-12-01
 vpc-lattice:
   api_ref: vpc-lattice/latest/APIReference/Welcome.html
-  blurb: ''
+  blurb: is an application networking service that connects, monitors, and secures communications between your services and applications.
   sdk_id: VPC Lattice
   expanded:
     long: Amazon VPC Lattice
@@ -3814,7 +3814,7 @@ wafv2:
   version: wafv2-2019-07-29
 workdocs:
   api_ref: workdocs/latest/APIReference/Welcome.html
-  blurb: ''
+  blurb: is a fully managed, secure content creation, storage, and collaboration service.
   sdk_id: WorkDocs
   expanded:
     long: Amazon WorkDocs
@@ -3830,7 +3830,7 @@ workdocs:
   version: workdocs-2016-05-01
 workmail:
   api_ref: workmail/latest/APIReference/Welcome.html
-  blurb: ''
+  blurb: is a secure, managed business email and calendar service with support for existing desktop and mobile email clients.
   sdk_id: WorkMail
   expanded:
     long: Amazon WorkMail
@@ -3846,7 +3846,7 @@ workmail:
   version: workmail-2017-10-01
 workmailmessageflow:
   api_ref: workmail/latest/APIReference/Welcome.html
-  blurb: ''
+  blurb: lets you access and update email messages in transit in your Amazon WorkMail organization.
   sdk_id: WorkMailMessageFlow
   expanded:
     long: Amazon WorkMail Message Flow
@@ -3862,7 +3862,7 @@ workmailmessageflow:
   version: workmailmessageflow-2019-05-01
 workspaces:
   api_ref: workspaces/latest/api/welcome.html
-  blurb: ''
+  blurb: is a fully managed virtual desktop infrastructure (VDI) service that provisions Windows or Linux desktops for your users.
   sdk_id: WorkSpaces
   expanded:
     long: Amazon WorkSpaces
@@ -3878,7 +3878,7 @@ workspaces:
   version: workspaces-2015-04-08
 xray:
   api_ref: xray/latest/api/Welcome.html
-  blurb: ''
+  blurb: helps developers analyze and debug distributed applications, such as those built using a microservices architecture.
   sdk_id: XRay
   expanded:
     long: AWS X-Ray
